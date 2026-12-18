@@ -2,9 +2,9 @@
 if game.GameId == 6269446951 then
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/sl"))()
 
--- 
-elseif game.GameId == 6035872082 then
-	loadstring(game:HttpGet(""))()
+-- Lucky Block
+elseif game.GameId == 279565647 then
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/luckb"))()
 
 else
 	warn("Error's Hub: no script for this game (GameId " .. game.GameId .. ")")
