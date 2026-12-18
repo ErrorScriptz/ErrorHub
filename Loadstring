@@ -1,0 +1,11 @@
+-- Smooth Slicing
+if game.GameId == 6269446951 then
+	loadstring(game:HttpGet(""))()
+
+-- 
+elseif game.GameId == 6035872082 then
+	loadstring(game:HttpGet(""))()
+
+else
+	warn("Error's Hub: no script for this game (GameId " .. game.GameId .. ")")
+end
