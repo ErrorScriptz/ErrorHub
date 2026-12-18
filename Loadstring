@@ -1,6 +1,6 @@
 -- Smooth Slicing
 if game.GameId == 6269446951 then
-	loadstring(game:HttpGet(""))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/sl"))()
 
 -- 
 elseif game.GameId == 6035872082 then
