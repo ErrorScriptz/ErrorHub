@@ -2,13 +2,17 @@
 if game.GameId == 2309508401 then
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/sl"))()
 
--- Lucky Block
+-- Lucky Block Battlegrounds
 elseif game.GameId == 279565647 then
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/luckb"))()
 
-	-- Arsenal
+-- Arsenal
 elseif game.GameId == 111958650 then
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/Ars"))()
+
+-- Og ck
+elseif game.GameId == 2275875059 then
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/Ck"))()
 
 else
 	warn("Error's Hub: no script for this game (GameId " .. game.GameId .. ")")
