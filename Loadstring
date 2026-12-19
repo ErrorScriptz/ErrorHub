@@ -6,6 +6,10 @@ if game.GameId == 6269446951 then
 elseif game.GameId == 279565647 then
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/luckb"))()
 
+	-- Arsenal
+elseif game.GameId == 111958650 then
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/Ars"))()
+
 else
 	warn("Error's Hub: no script for this game (GameId " .. game.GameId .. ")")
 end
