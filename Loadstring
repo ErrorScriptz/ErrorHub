@@ -1,5 +1,5 @@
 -- Smooth Slicing
-if game.GameId == 6269446951 then
+if game.GameId == 2309508401 then
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/sl"))()
 
 -- Lucky Block
