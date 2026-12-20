@@ -14,6 +14,10 @@ elseif game.GameId == 111958650 then
 elseif game.GameId == 2275875059 then
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/Ck"))()
 
+-- Demon Arena
+elseif game.GameId == 9564323481 then
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/DA"))()
+
 else
 	warn("Error's Hub: no script for this game (GameId " .. game.GameId .. ")")
 end
