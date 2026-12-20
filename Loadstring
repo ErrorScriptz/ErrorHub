@@ -18,6 +18,10 @@ elseif game.GameId == 2275875059 then
 elseif game.GameId == 9564323481 then
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/DA"))()
 
+-- +1 Huss Training
+elseif game.GameId == 140112576570538 then
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/ErrorScriptz/ErrorHub/refs/heads/main/HT"))()
+
 else
 	warn("Error's Hub: no script for this game (GameId " .. game.GameId .. ")")
 end
